@@ -2,8 +2,8 @@
 
 - **Mã đề:** 13
 - **Họ tên:Nguyễn Duy Khánh
-- **Lớp:**
-- **Link repository:**
+- **Lớp:**CNTT1
+- **Link repository:**https://github.com/khanhnguyenps24-spec/HN-K26-CNTT1_GDWeb_H01
 - **Hệ điều hành (Windows/macOS): Windows
 - **Trình duyệt dùng để kiểm tra (Chrome/Edge…):**
 
