@@ -3,7 +3,7 @@
 - **Mã đề:** 13
 - **Họ tên:** Nguyễn Duy Khánh
 - **Lớp:** CNTT1
-- **Link repository:** 
+- **Link repository:** https://github.com/khanhnguyenps24-spec/HN-K26-CNTT1_GDWeb_H01/blob/main/bai_lam_pha2.md
 - **Công cụ AI đã dùng (ChatGPT/Claude/Gemini):** Gemini
 - **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:** https://share.gemini.google/4VwB2iYtlsT0,https://gemini.google.com/app/d7974cd16f4713e1,https://gemini.google.com/app/1e02462b70eb4da6
 
